@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bordowy bus w stylu lat 90. (inspirowany T4), bez znaków towarowych. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- cień -->
+    <path android:fillColor="#33000000" android:pathData="M24,80h62v3h-62z" />
+    <!-- nadwozie -->
+    <path android:fillColor="#7A1F2B"
+        android:pathData="M23,72L23,57Q23,52.5 27.5,51.5L33,50.5L39.5,33.5Q40.5,31 43.5,31L82,31Q86,31 86,35L86,72Z" />
+    <!-- listwa -->
+    <path android:fillColor="#5C1520" android:pathData="M23,62h63v2.5h-63z" />
+    <!-- szyby -->
+    <path android:fillColor="#CFE3EA" android:pathData="M35.5,50.5L41.3,34.5Q41.8,34 42.6,34L47,34L47,50.5Z" />
+    <path android:fillColor="#CFE3EA" android:pathData="M50,34h11v16.5h-11z" />
+    <path android:fillColor="#CFE3EA" android:pathData="M64,34h11v16.5h-11z" />
+    <path android:fillColor="#CFE3EA" android:pathData="M78,34h5v16.5h-5z" />
+    <!-- drzwi -->
+    <path android:fillColor="#5C1520" android:pathData="M48,52h1.2v18h-1.2z" />
+    <!-- reflektor -->
+    <path android:fillColor="#FFE9A8" android:pathData="M23.5,55h4v4h-4z" />
+    <!-- zderzaki -->
+    <path android:fillColor="#3A3A3A" android:pathData="M21.5,69h7v4.5h-7z" />
+    <path android:fillColor="#3A3A3A" android:pathData="M81,69h6.5v4.5h-6.5z" />
+    <!-- koła -->
+    <path android:fillColor="#222222" android:pathData="M37,73m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0" />
+    <path android:fillColor="#B8B8B8" android:pathData="M37,73m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:fillColor="#222222" android:pathData="M73,73m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0" />
+    <path android:fillColor="#B8B8B8" android:pathData="M73,73m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
